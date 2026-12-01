@@ -108,7 +108,7 @@ description: Course schedule and modules for CS 3212.
 
 ### Advanced Dynamic Programming & Sequence Alignment
 
-**Slides:** [Nov 19](../assets/slides/Zirikly_20261119_website.pdf)
+**Slides:** [Nov 19](../assets/slides/Zirikly_20261119_website.pdf) · [Dec 1](../assets/slides/Zirikly_20261201_website.pdf)
 
 - Measuring similarity between sequences using DP
 - Longest Common Subsequence (LCS) tracking
