@@ -117,18 +117,14 @@ description: Course schedule and modules for CS 3212.
 
 ---
 
-## Module 4: Intractability & Advanced Paradigms [if time allows]
+## Module 4: Intractability, NP-Completeness & Approximation
 
-### Solution Spaces, Local Search & Intro to Complexity
-- Finding high-quality solutions when exact mathematical solutions take too long
-- Exploring solution spaces using local neighborhoods and randomized walks
-- Greedy Local Search and Simulated Annealing meta-heuristics
-- Defining what makes a problem computationally hard (P vs. NP complexity classes)
-
-### Approximation, Randomized Algorithms & Course Wrap-Up
-- Designing Approximation Algorithms with verifiable performance guarantees to cope with hard problems
-- Understanding the difference between Las Vegas and Monte Carlo randomized algorithms
-- Course synthesis and algorithmic paradigm selection matrix
+### P, NP, Reductions & Approximation Algorithms
+**Slides:** [Dec 3](../assets/slides/Zirikly_20261203_website.pdf) · Dec 8 (Study session)
+* Understanding computational intractability and exponential blowup in brute-force search (e.g., TSP)
+* Defining decision vs. optimization problems and complexity classes **P**, **NP**, **NP-Hard**, and **NP-Complete**
+* Proving relative hardness via polynomial-time reductions ($\text{Independent Set} \le_p \text{Vertex Cover}$ and $\text{3-SAT} \le_p \text{Independent Set}$)
+* Coping with NP-hard problems using polynomial-time **Approximation Algorithms** with provable guarantees (the 2-approximation for Vertex Cover via maximal matching)
 
 ---
 
