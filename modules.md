@@ -120,11 +120,13 @@ description: Course schedule and modules for CS 3212.
 ## Module 4: Intractability, NP-Completeness & Approximation
 
 ### P, NP, Reductions & Approximation Algorithms
+
 **Slides:** [Dec 3](../assets/slides/Zirikly_20261203_website.pdf) · Dec 8 (Study session)
-* Understanding computational intractability and exponential blowup in brute-force search (e.g., TSP)
-* Defining decision vs. optimization problems and complexity classes **P**, **NP**, **NP-Hard**, and **NP-Complete**
-* Proving relative hardness via polynomial-time reductions ($\text{Independent Set} \le_p \text{Vertex Cover}$ and $\text{3-SAT} \le_p \text{Independent Set}$)
-* Coping with NP-hard problems using polynomial-time **Approximation Algorithms** with provable guarantees (the 2-approximation for Vertex Cover via maximal matching)
+
+- Computational intractability and exponential blowup in brute-force search (e.g., TSP)
+- Decision vs. optimization problems and the complexity classes P, NP, NP-Hard, and NP-Complete
+- Proving relative hardness via polynomial-time reductions (Independent Set to Vertex Cover, 3-SAT to Independent Set)
+- Coping with NP-hard problems using approximation algorithms with provable guarantees (2-approximation for Vertex Cover via maximal matching)
 
 ---
 
